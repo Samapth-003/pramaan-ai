@@ -1,0 +1,8 @@
+[
+  {
+    "id": "service-comparison",
+    "publisher": "Example Hosting Lab",
+    "url": "https://lab.example/service-comparison.csv",
+    "csv_file": "service-comparison.csv"
+  }
+]

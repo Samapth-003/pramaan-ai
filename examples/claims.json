@@ -1,0 +1,74 @@
+[
+  {
+    "id": "aster-cost",
+    "subject": "Aster",
+    "period": "2026-Q4",
+    "metric": "monthly cost",
+    "operator": "lte",
+    "value": "8000",
+    "unit": "INR"
+  },
+  {
+    "id": "aster-uptime",
+    "subject": "Aster",
+    "period": "2026-Q4",
+    "metric": "availability",
+    "operator": "gte",
+    "value": "99.9",
+    "unit": "percent"
+  },
+  {
+    "id": "aster-setup",
+    "subject": "Aster",
+    "period": "2026-Q4",
+    "metric": "setup",
+    "operator": "lte",
+    "value": "4",
+    "unit": "hours"
+  },
+  {
+    "id": "aster-backup",
+    "subject": "Aster",
+    "period": "2026-Q4",
+    "metric": "backup retention",
+    "operator": "gte",
+    "value": "30",
+    "unit": "days"
+  },
+  {
+    "id": "birch-cost",
+    "subject": "Birch",
+    "period": "2026-Q4",
+    "metric": "monthly cost",
+    "operator": "lte",
+    "value": "8000",
+    "unit": "INR"
+  },
+  {
+    "id": "birch-uptime",
+    "subject": "Birch",
+    "period": "2026-Q4",
+    "metric": "availability",
+    "operator": "gte",
+    "value": "99.9",
+    "unit": "percent"
+  },
+  {
+    "id": "birch-setup",
+    "subject": "Birch",
+    "period": "2026-Q4",
+    "metric": "setup",
+    "operator": "lte",
+    "value": "4",
+    "unit": "hours"
+  },
+  {
+    "id": "birch-backup",
+    "subject": "Birch",
+    "period": "2026-Q4",
+    "metric": "backup retention",
+    "operator": "gte",
+    "value": "30",
+    "unit": "days"
+  }
+]

@@ -1,0 +1,1082 @@
+[
+  [
+    "Pine offers email in FY2021.",
+    "Pine provides email in FY2021.",
+    "entailment"
+  ],
+  [
+    "Pine offers email in FY2021.",
+    "Oak offers email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine offers email in FY2021.",
+    "Pine offers messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine offers email in FY2021.",
+    "Pine offers email in FY2022.",
+    "neutral"
+  ],
+  [
+    "Pine offers email in FY2021.",
+    "Pine requires email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine offers email in FY2021.",
+    "Pine does not provide email in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Pine does not offer email in FY2021.",
+    "Pine provides email in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Pine does not offer email in FY2021.",
+    "Pine does not provide email in FY2021.",
+    "entailment"
+  ],
+  [
+    "Pine does not offer email in FY2021.",
+    "Oak does not offer email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine does not offer email in FY2021.",
+    "Pine does not offer messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine does not offer email in FY2021.",
+    "Pine does not offer email in FY2022.",
+    "neutral"
+  ],
+  [
+    "Pine does not offer email in FY2021.",
+    "Pine does not require email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine offers archives in FY2021.",
+    "Pine provides archives in FY2021.",
+    "entailment"
+  ],
+  [
+    "Pine offers archives in FY2021.",
+    "Pine does not provide archives in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Pine offers archives in FY2021.",
+    "Oak does not offer archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine offers archives in FY2021.",
+    "Pine does not offer email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine offers archives in FY2021.",
+    "Pine does not offer archives in FY2022.",
+    "neutral"
+  ],
+  [
+    "Pine offers archives in FY2021.",
+    "Pine does not require archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine does not offer archives in FY2021.",
+    "Pine provides archives in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Pine does not offer archives in FY2021.",
+    "Oak offers archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine does not offer archives in FY2021.",
+    "Pine offers email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine does not offer archives in FY2021.",
+    "Pine offers archives in FY2022.",
+    "neutral"
+  ],
+  [
+    "Pine does not offer archives in FY2021.",
+    "Pine requires archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine does not offer archives in FY2021.",
+    "Pine does not provide archives in FY2021.",
+    "entailment"
+  ],
+  [
+    "Pine offers messaging in FY2021.",
+    "Pine provides messaging in FY2021.",
+    "entailment"
+  ],
+  [
+    "Pine offers messaging in FY2021.",
+    "Oak offers messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine offers messaging in FY2021.",
+    "Pine offers archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine offers messaging in FY2021.",
+    "Pine offers messaging in FY2022.",
+    "neutral"
+  ],
+  [
+    "Pine offers messaging in FY2021.",
+    "Pine requires messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine offers messaging in FY2021.",
+    "Pine does not provide messaging in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Pine does not offer messaging in FY2021.",
+    "Pine provides messaging in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Pine does not offer messaging in FY2021.",
+    "Pine does not provide messaging in FY2021.",
+    "entailment"
+  ],
+  [
+    "Pine does not offer messaging in FY2021.",
+    "Oak does not offer messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine does not offer messaging in FY2021.",
+    "Pine does not offer archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Pine does not offer messaging in FY2021.",
+    "Pine does not offer messaging in FY2022.",
+    "neutral"
+  ],
+  [
+    "Pine does not offer messaging in FY2021.",
+    "Pine does not require messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill offers email in FY2021.",
+    "Hill provides email in FY2021.",
+    "entailment"
+  ],
+  [
+    "Hill offers email in FY2021.",
+    "Hill does not provide email in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Hill offers email in FY2021.",
+    "Pine does not offer email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill offers email in FY2021.",
+    "Hill does not offer messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill offers email in FY2021.",
+    "Hill does not offer email in FY2022.",
+    "neutral"
+  ],
+  [
+    "Hill offers email in FY2021.",
+    "Hill does not require email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer email in FY2021.",
+    "Hill provides email in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Hill does not offer email in FY2021.",
+    "Pine offers email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer email in FY2021.",
+    "Hill offers messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer email in FY2021.",
+    "Hill offers email in FY2022.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer email in FY2021.",
+    "Hill requires email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer email in FY2021.",
+    "Hill does not provide email in FY2021.",
+    "entailment"
+  ],
+  [
+    "Hill offers archives in FY2021.",
+    "Hill provides archives in FY2021.",
+    "entailment"
+  ],
+  [
+    "Hill offers archives in FY2021.",
+    "Pine offers archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill offers archives in FY2021.",
+    "Hill offers email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill offers archives in FY2021.",
+    "Hill offers archives in FY2022.",
+    "neutral"
+  ],
+  [
+    "Hill offers archives in FY2021.",
+    "Hill requires archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill offers archives in FY2021.",
+    "Hill does not provide archives in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Hill does not offer archives in FY2021.",
+    "Hill provides archives in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Hill does not offer archives in FY2021.",
+    "Hill does not provide archives in FY2021.",
+    "entailment"
+  ],
+  [
+    "Hill does not offer archives in FY2021.",
+    "Pine does not offer archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer archives in FY2021.",
+    "Hill does not offer email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer archives in FY2021.",
+    "Hill does not offer archives in FY2022.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer archives in FY2021.",
+    "Hill does not require archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill offers messaging in FY2021.",
+    "Hill provides messaging in FY2021.",
+    "entailment"
+  ],
+  [
+    "Hill offers messaging in FY2021.",
+    "Hill does not provide messaging in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Hill offers messaging in FY2021.",
+    "Pine does not offer messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill offers messaging in FY2021.",
+    "Hill does not offer archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill offers messaging in FY2021.",
+    "Hill does not offer messaging in FY2022.",
+    "neutral"
+  ],
+  [
+    "Hill offers messaging in FY2021.",
+    "Hill does not require messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer messaging in FY2021.",
+    "Hill provides messaging in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Hill does not offer messaging in FY2021.",
+    "Pine offers messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer messaging in FY2021.",
+    "Hill offers archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer messaging in FY2021.",
+    "Hill offers messaging in FY2022.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer messaging in FY2021.",
+    "Hill requires messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Hill does not offer messaging in FY2021.",
+    "Hill does not provide messaging in FY2021.",
+    "entailment"
+  ],
+  [
+    "Maple offers email in FY2021.",
+    "Maple provides email in FY2021.",
+    "entailment"
+  ],
+  [
+    "Maple offers email in FY2021.",
+    "Hill offers email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple offers email in FY2021.",
+    "Maple offers messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple offers email in FY2021.",
+    "Maple offers email in FY2022.",
+    "neutral"
+  ],
+  [
+    "Maple offers email in FY2021.",
+    "Maple requires email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple offers email in FY2021.",
+    "Maple does not provide email in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Maple does not offer email in FY2021.",
+    "Maple provides email in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Maple does not offer email in FY2021.",
+    "Maple does not provide email in FY2021.",
+    "entailment"
+  ],
+  [
+    "Maple does not offer email in FY2021.",
+    "Hill does not offer email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple does not offer email in FY2021.",
+    "Maple does not offer messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple does not offer email in FY2021.",
+    "Maple does not offer email in FY2022.",
+    "neutral"
+  ],
+  [
+    "Maple does not offer email in FY2021.",
+    "Maple does not require email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple offers archives in FY2021.",
+    "Maple provides archives in FY2021.",
+    "entailment"
+  ],
+  [
+    "Maple offers archives in FY2021.",
+    "Maple does not provide archives in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Maple offers archives in FY2021.",
+    "Hill does not offer archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple offers archives in FY2021.",
+    "Maple does not offer email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple offers archives in FY2021.",
+    "Maple does not offer archives in FY2022.",
+    "neutral"
+  ],
+  [
+    "Maple offers archives in FY2021.",
+    "Maple does not require archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple does not offer archives in FY2021.",
+    "Maple provides archives in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Maple does not offer archives in FY2021.",
+    "Hill offers archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple does not offer archives in FY2021.",
+    "Maple offers email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple does not offer archives in FY2021.",
+    "Maple offers archives in FY2022.",
+    "neutral"
+  ],
+  [
+    "Maple does not offer archives in FY2021.",
+    "Maple requires archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple does not offer archives in FY2021.",
+    "Maple does not provide archives in FY2021.",
+    "entailment"
+  ],
+  [
+    "Maple offers messaging in FY2021.",
+    "Maple provides messaging in FY2021.",
+    "entailment"
+  ],
+  [
+    "Maple offers messaging in FY2021.",
+    "Hill offers messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple offers messaging in FY2021.",
+    "Maple offers archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple offers messaging in FY2021.",
+    "Maple offers messaging in FY2022.",
+    "neutral"
+  ],
+  [
+    "Maple offers messaging in FY2021.",
+    "Maple requires messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple offers messaging in FY2021.",
+    "Maple does not provide messaging in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Maple does not offer messaging in FY2021.",
+    "Maple provides messaging in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Maple does not offer messaging in FY2021.",
+    "Maple does not provide messaging in FY2021.",
+    "entailment"
+  ],
+  [
+    "Maple does not offer messaging in FY2021.",
+    "Hill does not offer messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple does not offer messaging in FY2021.",
+    "Maple does not offer archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Maple does not offer messaging in FY2021.",
+    "Maple does not offer messaging in FY2022.",
+    "neutral"
+  ],
+  [
+    "Maple does not offer messaging in FY2021.",
+    "Maple does not require messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake offers email in FY2021.",
+    "Lake provides email in FY2021.",
+    "entailment"
+  ],
+  [
+    "Lake offers email in FY2021.",
+    "Lake does not provide email in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Lake offers email in FY2021.",
+    "Maple does not offer email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake offers email in FY2021.",
+    "Lake does not offer messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake offers email in FY2021.",
+    "Lake does not offer email in FY2022.",
+    "neutral"
+  ],
+  [
+    "Lake offers email in FY2021.",
+    "Lake does not require email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer email in FY2021.",
+    "Lake provides email in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Lake does not offer email in FY2021.",
+    "Maple offers email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer email in FY2021.",
+    "Lake offers messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer email in FY2021.",
+    "Lake offers email in FY2022.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer email in FY2021.",
+    "Lake requires email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer email in FY2021.",
+    "Lake does not provide email in FY2021.",
+    "entailment"
+  ],
+  [
+    "Lake offers archives in FY2021.",
+    "Lake provides archives in FY2021.",
+    "entailment"
+  ],
+  [
+    "Lake offers archives in FY2021.",
+    "Maple offers archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake offers archives in FY2021.",
+    "Lake offers email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake offers archives in FY2021.",
+    "Lake offers archives in FY2022.",
+    "neutral"
+  ],
+  [
+    "Lake offers archives in FY2021.",
+    "Lake requires archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake offers archives in FY2021.",
+    "Lake does not provide archives in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Lake does not offer archives in FY2021.",
+    "Lake provides archives in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Lake does not offer archives in FY2021.",
+    "Lake does not provide archives in FY2021.",
+    "entailment"
+  ],
+  [
+    "Lake does not offer archives in FY2021.",
+    "Maple does not offer archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer archives in FY2021.",
+    "Lake does not offer email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer archives in FY2021.",
+    "Lake does not offer archives in FY2022.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer archives in FY2021.",
+    "Lake does not require archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake offers messaging in FY2021.",
+    "Lake provides messaging in FY2021.",
+    "entailment"
+  ],
+  [
+    "Lake offers messaging in FY2021.",
+    "Lake does not provide messaging in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Lake offers messaging in FY2021.",
+    "Maple does not offer messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake offers messaging in FY2021.",
+    "Lake does not offer archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake offers messaging in FY2021.",
+    "Lake does not offer messaging in FY2022.",
+    "neutral"
+  ],
+  [
+    "Lake offers messaging in FY2021.",
+    "Lake does not require messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer messaging in FY2021.",
+    "Lake provides messaging in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Lake does not offer messaging in FY2021.",
+    "Maple offers messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer messaging in FY2021.",
+    "Lake offers archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer messaging in FY2021.",
+    "Lake offers messaging in FY2022.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer messaging in FY2021.",
+    "Lake requires messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Lake does not offer messaging in FY2021.",
+    "Lake does not provide messaging in FY2021.",
+    "entailment"
+  ],
+  [
+    "Rain offers email in FY2021.",
+    "Rain provides email in FY2021.",
+    "entailment"
+  ],
+  [
+    "Rain offers email in FY2021.",
+    "Lake offers email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain offers email in FY2021.",
+    "Rain offers messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain offers email in FY2021.",
+    "Rain offers email in FY2022.",
+    "neutral"
+  ],
+  [
+    "Rain offers email in FY2021.",
+    "Rain requires email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain offers email in FY2021.",
+    "Rain does not provide email in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Rain does not offer email in FY2021.",
+    "Rain provides email in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Rain does not offer email in FY2021.",
+    "Rain does not provide email in FY2021.",
+    "entailment"
+  ],
+  [
+    "Rain does not offer email in FY2021.",
+    "Lake does not offer email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain does not offer email in FY2021.",
+    "Rain does not offer messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain does not offer email in FY2021.",
+    "Rain does not offer email in FY2022.",
+    "neutral"
+  ],
+  [
+    "Rain does not offer email in FY2021.",
+    "Rain does not require email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain offers archives in FY2021.",
+    "Rain provides archives in FY2021.",
+    "entailment"
+  ],
+  [
+    "Rain offers archives in FY2021.",
+    "Rain does not provide archives in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Rain offers archives in FY2021.",
+    "Lake does not offer archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain offers archives in FY2021.",
+    "Rain does not offer email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain offers archives in FY2021.",
+    "Rain does not offer archives in FY2022.",
+    "neutral"
+  ],
+  [
+    "Rain offers archives in FY2021.",
+    "Rain does not require archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain does not offer archives in FY2021.",
+    "Rain provides archives in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Rain does not offer archives in FY2021.",
+    "Lake offers archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain does not offer archives in FY2021.",
+    "Rain offers email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain does not offer archives in FY2021.",
+    "Rain offers archives in FY2022.",
+    "neutral"
+  ],
+  [
+    "Rain does not offer archives in FY2021.",
+    "Rain requires archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain does not offer archives in FY2021.",
+    "Rain does not provide archives in FY2021.",
+    "entailment"
+  ],
+  [
+    "Rain offers messaging in FY2021.",
+    "Rain provides messaging in FY2021.",
+    "entailment"
+  ],
+  [
+    "Rain offers messaging in FY2021.",
+    "Lake offers messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain offers messaging in FY2021.",
+    "Rain offers archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain offers messaging in FY2021.",
+    "Rain offers messaging in FY2022.",
+    "neutral"
+  ],
+  [
+    "Rain offers messaging in FY2021.",
+    "Rain requires messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain offers messaging in FY2021.",
+    "Rain does not provide messaging in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Rain does not offer messaging in FY2021.",
+    "Rain provides messaging in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Rain does not offer messaging in FY2021.",
+    "Rain does not provide messaging in FY2021.",
+    "entailment"
+  ],
+  [
+    "Rain does not offer messaging in FY2021.",
+    "Lake does not offer messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain does not offer messaging in FY2021.",
+    "Rain does not offer archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Rain does not offer messaging in FY2021.",
+    "Rain does not offer messaging in FY2022.",
+    "neutral"
+  ],
+  [
+    "Rain does not offer messaging in FY2021.",
+    "Rain does not require messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak offers email in FY2021.",
+    "Oak provides email in FY2021.",
+    "entailment"
+  ],
+  [
+    "Oak offers email in FY2021.",
+    "Oak does not provide email in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Oak offers email in FY2021.",
+    "Rain does not offer email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak offers email in FY2021.",
+    "Oak does not offer messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak offers email in FY2021.",
+    "Oak does not offer email in FY2022.",
+    "neutral"
+  ],
+  [
+    "Oak offers email in FY2021.",
+    "Oak does not require email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer email in FY2021.",
+    "Oak provides email in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Oak does not offer email in FY2021.",
+    "Rain offers email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer email in FY2021.",
+    "Oak offers messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer email in FY2021.",
+    "Oak offers email in FY2022.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer email in FY2021.",
+    "Oak requires email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer email in FY2021.",
+    "Oak does not provide email in FY2021.",
+    "entailment"
+  ],
+  [
+    "Oak offers archives in FY2021.",
+    "Oak provides archives in FY2021.",
+    "entailment"
+  ],
+  [
+    "Oak offers archives in FY2021.",
+    "Rain offers archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak offers archives in FY2021.",
+    "Oak offers email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak offers archives in FY2021.",
+    "Oak offers archives in FY2022.",
+    "neutral"
+  ],
+  [
+    "Oak offers archives in FY2021.",
+    "Oak requires archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak offers archives in FY2021.",
+    "Oak does not provide archives in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Oak does not offer archives in FY2021.",
+    "Oak provides archives in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Oak does not offer archives in FY2021.",
+    "Oak does not provide archives in FY2021.",
+    "entailment"
+  ],
+  [
+    "Oak does not offer archives in FY2021.",
+    "Rain does not offer archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer archives in FY2021.",
+    "Oak does not offer email in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer archives in FY2021.",
+    "Oak does not offer archives in FY2022.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer archives in FY2021.",
+    "Oak does not require archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak offers messaging in FY2021.",
+    "Oak provides messaging in FY2021.",
+    "entailment"
+  ],
+  [
+    "Oak offers messaging in FY2021.",
+    "Oak does not provide messaging in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Oak offers messaging in FY2021.",
+    "Rain does not offer messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak offers messaging in FY2021.",
+    "Oak does not offer archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak offers messaging in FY2021.",
+    "Oak does not offer messaging in FY2022.",
+    "neutral"
+  ],
+  [
+    "Oak offers messaging in FY2021.",
+    "Oak does not require messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer messaging in FY2021.",
+    "Oak provides messaging in FY2021.",
+    "contradiction"
+  ],
+  [
+    "Oak does not offer messaging in FY2021.",
+    "Rain offers messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer messaging in FY2021.",
+    "Oak offers archives in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer messaging in FY2021.",
+    "Oak offers messaging in FY2022.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer messaging in FY2021.",
+    "Oak requires messaging in FY2021.",
+    "neutral"
+  ],
+  [
+    "Oak does not offer messaging in FY2021.",
+    "Oak does not provide messaging in FY2021.",
+    "entailment"
+  ]
+]

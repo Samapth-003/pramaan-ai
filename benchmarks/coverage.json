@@ -1,0 +1,101 @@
+{
+  "hit": 726,
+  "total": 768,
+  "fraction": 0.9453125,
+  "files": {
+    "verify.py": {
+      "hit": 167,
+      "total": 182,
+      "missed": [
+        27,
+        44,
+        78,
+        80,
+        83,
+        86,
+        90,
+        93,
+        98,
+        104,
+        113,
+        118,
+        129,
+        139,
+        194
+      ]
+    },
+    "language.py": {
+      "hit": 66,
+      "total": 68,
+      "missed": [
+        57,
+        75
+      ]
+    },
+    "discovery.py": {
+      "hit": 144,
+      "total": 155,
+      "missed": [
+        41,
+        51,
+        63,
+        64,
+        85,
+        90,
+        96,
+        123,
+        125,
+        147,
+        160
+      ]
+    },
+    "inference.py": {
+      "hit": 34,
+      "total": 34,
+      "missed": []
+    },
+    "__init__.py": {
+      "hit": 6,
+      "total": 6,
+      "missed": []
+    },
+    "numbers.py": {
+      "hit": 43,
+      "total": 46,
+      "missed": [
+        21,
+        42,
+        52
+      ]
+    },
+    "__main__.py": {
+      "hit": 71,
+      "total": 75,
+      "missed": [
+        15,
+        19,
+        22,
+        24
+      ]
+    },
+    "engine.py": {
+      "hit": 135,
+      "total": 138,
+      "missed": [
+        56,
+        86,
+        134
+      ]
+    },
+    "api.py": {
+      "hit": 60,
+      "total": 64,
+      "missed": [
+        16,
+        19,
+        23,
+        54
+      ]
+    }
+  }
+}

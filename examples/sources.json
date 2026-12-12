@@ -1,0 +1,20 @@
+[
+  {
+    "id": "aster-service-spec",
+    "publisher": "Aster Hosting",
+    "url": "https://aster.example/service-spec",
+    "text": "Service specifications for the fictional hosting demo.\nAster | 2026-Q4 | monthly cost | 7000 | INR\nAster | 2026-Q4 | availability | 99.95 | percent\nAster | 2026-Q4 | setup | 4 | hours\n"
+  },
+  {
+    "id": "birch-service-spec",
+    "publisher": "Birch Hosting",
+    "url": "https://birch.example/service-spec",
+    "text": "Service specifications for the fictional hosting demo.\nBirch | 2026-Q4 | monthly cost | 6500 | INR\nBirch | 2026-Q4 | availability | 99.70 | percent\nBirch | 2026-Q4 | setup | 3 | hours\n"
+  },
+  {
+    "id": "deployment-audit",
+    "publisher": "Example Deployment Lab",
+    "url": "https://audit.example/aster-deployment",
+    "text": "Aster | 2026-Q4 | setup | 5 | hours\n"
+  }
+]

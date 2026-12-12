@@ -1,0 +1,26 @@
+test_permissions_and_resource_limits (test_api.ServiceTests.test_permissions_and_resource_limits) ... ok
+test_cli_json_and_no_overwrite (test_cli_v2.CliV2.test_cli_json_and_no_overwrite) ... ok
+test_growth_ratio_difference_sum (test_engine.Arithmetic.test_growth_ratio_difference_sum) ... ok
+test_invalid_inputs (test_engine.Arithmetic.test_invalid_inputs) ... ok
+test_zero_and_rounding (test_engine.Arithmetic.test_zero_and_rounding) ... ok
+test_do_not_execute_or_infer (test_engine.Language.test_do_not_execute_or_infer) ... ok
+test_grammar_and_evidence (test_engine.Language.test_grammar_and_evidence) ... ok
+test_held_out_predicate (test_engine.Language.test_held_out_predicate) ... ok
+test_adapter_errors (test_engine.Sources.test_adapter_errors) ... ok
+test_dates (test_engine.Sources.test_dates) ... ok
+test_origin_and_conflict (test_engine.Sources.test_origin_and_conflict) ... ok
+test_trace_and_hash (test_engine.Sources.test_trace_and_hash) ... ok
+test_sqlite_provider_namespace (test_engine.Sql.test_sqlite_provider_namespace) ... ok
+test_bad_numbers_and_ambiguous_inputs_fail (test_verify.VerifyTests.test_bad_numbers_and_ambiguous_inputs_fail) ... ok
+test_bad_ports_and_urls_with_whitespace_are_rejected (test_verify.VerifyTests.test_bad_ports_and_urls_with_whitespace_are_rejected) ... ok
+test_cli_csv_file_is_relative_and_cannot_be_used_as_output (test_verify.VerifyTests.test_cli_csv_file_is_relative_and_cannot_be_used_as_output) ... ok
+test_csv_preserves_exact_quoted_excerpt_and_multiline_span (test_verify.VerifyTests.test_csv_preserves_exact_quoted_excerpt_and_multiline_span) ... ok
+test_drishti_retains_locator_and_rejects_changed_quote (test_verify.VerifyTests.test_drishti_retains_locator_and_rejects_changed_quote) ... ok
+test_invalid_csv_header_and_quotes_fail (test_verify.VerifyTests.test_invalid_csv_header_and_quotes_fail) ... ok
+test_precision_dimensions_and_duplicate_facts (test_verify.VerifyTests.test_precision_dimensions_and_duplicate_facts) ... ok
+test_sample_exercises_every_verdict (test_verify.VerifyTests.test_sample_exercises_every_verdict) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.823s
+
+OK

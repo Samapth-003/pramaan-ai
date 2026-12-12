@@ -1,0 +1,242 @@
+[
+  [
+    "Snow offers live chat in FY2023.",
+    "Snow provides live chat in FY2023.",
+    "entailment"
+  ],
+  [
+    "Snow offers live chat in FY2023.",
+    "Wind offers live chat in FY2023.",
+    "neutral"
+  ],
+  [
+    "Snow offers live chat in FY2023.",
+    "Snow offers telemetry in FY2023.",
+    "neutral"
+  ],
+  [
+    "Snow offers live chat in FY2023.",
+    "Snow offers live chat in FY2024.",
+    "neutral"
+  ],
+  [
+    "Snow offers live chat in FY2023.",
+    "Snow requires live chat in FY2023.",
+    "neutral"
+  ],
+  [
+    "Snow offers live chat in FY2023.",
+    "Snow does not provide live chat in FY2023.",
+    "contradiction"
+  ],
+  [
+    "Snow does not offer live chat in FY2023.",
+    "Snow provides live chat in FY2023.",
+    "contradiction"
+  ],
+  [
+    "Snow does not offer live chat in FY2023.",
+    "Snow does not provide live chat in FY2023.",
+    "entailment"
+  ],
+  [
+    "Snow does not offer live chat in FY2023.",
+    "Wind does not offer live chat in FY2023.",
+    "neutral"
+  ],
+  [
+    "Snow does not offer live chat in FY2023.",
+    "Snow does not offer telemetry in FY2023.",
+    "neutral"
+  ],
+  [
+    "Snow does not offer live chat in FY2023.",
+    "Snow does not offer live chat in FY2024.",
+    "neutral"
+  ],
+  [
+    "Snow does not offer live chat in FY2023.",
+    "Snow does not require live chat in FY2023.",
+    "neutral"
+  ],
+  [
+    "Snow offers telemetry in FY2023.",
+    "Snow provides telemetry in FY2023.",
+    "entailment"
+  ],
+  [
+    "Snow offers telemetry in FY2023.",
+    "Snow does not provide telemetry in FY2023.",
+    "contradiction"
+  ],
+  [
+    "Snow offers telemetry in FY2023.",
+    "Wind does not offer telemetry in FY2023.",
+    "neutral"
+  ],
+  [
+    "Snow offers telemetry in FY2023.",
+    "Snow does not offer live chat in FY2023.",
+    "neutral"
+  ],
+  [
+    "Snow offers telemetry in FY2023.",
+    "Snow does not offer telemetry in FY2024.",
+    "neutral"
+  ],
+  [
+    "Snow offers telemetry in FY2023.",
+    "Snow does not require telemetry in FY2023.",
+    "neutral"
+  ],
+  [
+    "Snow does not offer telemetry in FY2023.",
+    "Snow provides telemetry in FY2023.",
+    "contradiction"
+  ],
+  [
+    "Snow does not offer telemetry in FY2023.",
+    "Wind offers telemetry in FY2023.",
+    "neutral"
+  ],
+  [
+    "Snow does not offer telemetry in FY2023.",
+    "Snow offers live chat in FY2023.",
+    "neutral"
+  ],
+  [
+    "Snow does not offer telemetry in FY2023.",
+    "Snow offers telemetry in FY2024.",
+    "neutral"
+  ],
+  [
+    "Snow does not offer telemetry in FY2023.",
+    "Snow requires telemetry in FY2023.",
+    "neutral"
+  ],
+  [
+    "Snow does not offer telemetry in FY2023.",
+    "Snow does not provide telemetry in FY2023.",
+    "entailment"
+  ],
+  [
+    "Wind offers live chat in FY2023.",
+    "Wind provides live chat in FY2023.",
+    "entailment"
+  ],
+  [
+    "Wind offers live chat in FY2023.",
+    "Wind does not provide live chat in FY2023.",
+    "contradiction"
+  ],
+  [
+    "Wind offers live chat in FY2023.",
+    "Snow does not offer live chat in FY2023.",
+    "neutral"
+  ],
+  [
+    "Wind offers live chat in FY2023.",
+    "Wind does not offer telemetry in FY2023.",
+    "neutral"
+  ],
+  [
+    "Wind offers live chat in FY2023.",
+    "Wind does not offer live chat in FY2024.",
+    "neutral"
+  ],
+  [
+    "Wind offers live chat in FY2023.",
+    "Wind does not require live chat in FY2023.",
+    "neutral"
+  ],
+  [
+    "Wind does not offer live chat in FY2023.",
+    "Wind provides live chat in FY2023.",
+    "contradiction"
+  ],
+  [
+    "Wind does not offer live chat in FY2023.",
+    "Snow offers live chat in FY2023.",
+    "neutral"
+  ],
+  [
+    "Wind does not offer live chat in FY2023.",
+    "Wind offers telemetry in FY2023.",
+    "neutral"
+  ],
+  [
+    "Wind does not offer live chat in FY2023.",
+    "Wind offers live chat in FY2024.",
+    "neutral"
+  ],
+  [
+    "Wind does not offer live chat in FY2023.",
+    "Wind requires live chat in FY2023.",
+    "neutral"
+  ],
+  [
+    "Wind does not offer live chat in FY2023.",
+    "Wind does not provide live chat in FY2023.",
+    "entailment"
+  ],
+  [
+    "Wind offers telemetry in FY2023.",
+    "Wind provides telemetry in FY2023.",
+    "entailment"
+  ],
+  [
+    "Wind offers telemetry in FY2023.",
+    "Snow offers telemetry in FY2023.",
+    "neutral"
+  ],
+  [
+    "Wind offers telemetry in FY2023.",
+    "Wind offers live chat in FY2023.",
+    "neutral"
+  ],
+  [
+    "Wind offers telemetry in FY2023.",
+    "Wind offers telemetry in FY2024.",
+    "neutral"
+  ],
+  [
+    "Wind offers telemetry in FY2023.",
+    "Wind requires telemetry in FY2023.",
+    "neutral"
+  ],
+  [
+    "Wind offers telemetry in FY2023.",
+    "Wind does not provide telemetry in FY2023.",
+    "contradiction"
+  ],
+  [
+    "Wind does not offer telemetry in FY2023.",
+    "Wind provides telemetry in FY2023.",
+    "contradiction"
+  ],
+  [
+    "Wind does not offer telemetry in FY2023.",
+    "Wind does not provide telemetry in FY2023.",
+    "entailment"
+  ],
+  [
+    "Wind does not offer telemetry in FY2023.",
+    "Snow does not offer telemetry in FY2023.",
+    "neutral"
+  ],
+  [
+    "Wind does not offer telemetry in FY2023.",
+    "Wind does not offer live chat in FY2023.",
+    "neutral"
+  ],
+  [
+    "Wind does not offer telemetry in FY2023.",
+    "Wind does not offer telemetry in FY2024.",
+    "neutral"
+  ],
+  [
+    "Wind does not offer telemetry in FY2023.",
+    "Wind does not require telemetry in FY2023.",
+    "neutral"
+  ]
+]

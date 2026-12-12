@@ -1,0 +1,7 @@
+subject,period,metric,value,unit
+Aster,2026-Q4,monthly cost,7000,INR
+Aster,2026-Q4,availability,99.95,percent
+Aster,2026-Q4,setup,4,hours
+Birch,2026-Q4,monthly cost,6500,INR
+Birch,2026-Q4,availability,99.70,percent
+Birch,2026-Q4,setup,3,hours

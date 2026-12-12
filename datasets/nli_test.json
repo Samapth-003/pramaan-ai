@@ -1,0 +1,722 @@
+[
+  [
+    "Willow offers backup in FY2025.",
+    "Willow provides backup in FY2025.",
+    "entailment"
+  ],
+  [
+    "Willow offers backup in FY2025.",
+    "Larch offers backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow offers backup in FY2025.",
+    "Willow offers voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow offers backup in FY2025.",
+    "Willow offers backup in FY2026.",
+    "neutral"
+  ],
+  [
+    "Willow offers backup in FY2025.",
+    "Willow requires backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow offers backup in FY2025.",
+    "Willow does not provide backup in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Willow does not offer backup in FY2025.",
+    "Willow provides backup in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Willow does not offer backup in FY2025.",
+    "Willow does not provide backup in FY2025.",
+    "entailment"
+  ],
+  [
+    "Willow does not offer backup in FY2025.",
+    "Larch does not offer backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow does not offer backup in FY2025.",
+    "Willow does not offer voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow does not offer backup in FY2025.",
+    "Willow does not offer backup in FY2026.",
+    "neutral"
+  ],
+  [
+    "Willow does not offer backup in FY2025.",
+    "Willow does not require backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow offers analytics in FY2025.",
+    "Willow provides analytics in FY2025.",
+    "entailment"
+  ],
+  [
+    "Willow offers analytics in FY2025.",
+    "Willow does not provide analytics in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Willow offers analytics in FY2025.",
+    "Larch does not offer analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow offers analytics in FY2025.",
+    "Willow does not offer backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow offers analytics in FY2025.",
+    "Willow does not offer analytics in FY2026.",
+    "neutral"
+  ],
+  [
+    "Willow offers analytics in FY2025.",
+    "Willow does not require analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow does not offer analytics in FY2025.",
+    "Willow provides analytics in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Willow does not offer analytics in FY2025.",
+    "Larch offers analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow does not offer analytics in FY2025.",
+    "Willow offers backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow does not offer analytics in FY2025.",
+    "Willow offers analytics in FY2026.",
+    "neutral"
+  ],
+  [
+    "Willow does not offer analytics in FY2025.",
+    "Willow requires analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow does not offer analytics in FY2025.",
+    "Willow does not provide analytics in FY2025.",
+    "entailment"
+  ],
+  [
+    "Willow offers voice in FY2025.",
+    "Willow provides voice in FY2025.",
+    "entailment"
+  ],
+  [
+    "Willow offers voice in FY2025.",
+    "Larch offers voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow offers voice in FY2025.",
+    "Willow offers analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow offers voice in FY2025.",
+    "Willow offers voice in FY2026.",
+    "neutral"
+  ],
+  [
+    "Willow offers voice in FY2025.",
+    "Willow requires voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow offers voice in FY2025.",
+    "Willow does not provide voice in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Willow does not offer voice in FY2025.",
+    "Willow provides voice in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Willow does not offer voice in FY2025.",
+    "Willow does not provide voice in FY2025.",
+    "entailment"
+  ],
+  [
+    "Willow does not offer voice in FY2025.",
+    "Larch does not offer voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow does not offer voice in FY2025.",
+    "Willow does not offer analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Willow does not offer voice in FY2025.",
+    "Willow does not offer voice in FY2026.",
+    "neutral"
+  ],
+  [
+    "Willow does not offer voice in FY2025.",
+    "Willow does not require voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar offers backup in FY2025.",
+    "Cedar provides backup in FY2025.",
+    "entailment"
+  ],
+  [
+    "Cedar offers backup in FY2025.",
+    "Cedar does not provide backup in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Cedar offers backup in FY2025.",
+    "Willow does not offer backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar offers backup in FY2025.",
+    "Cedar does not offer voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar offers backup in FY2025.",
+    "Cedar does not offer backup in FY2026.",
+    "neutral"
+  ],
+  [
+    "Cedar offers backup in FY2025.",
+    "Cedar does not require backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer backup in FY2025.",
+    "Cedar provides backup in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Cedar does not offer backup in FY2025.",
+    "Willow offers backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer backup in FY2025.",
+    "Cedar offers voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer backup in FY2025.",
+    "Cedar offers backup in FY2026.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer backup in FY2025.",
+    "Cedar requires backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer backup in FY2025.",
+    "Cedar does not provide backup in FY2025.",
+    "entailment"
+  ],
+  [
+    "Cedar offers analytics in FY2025.",
+    "Cedar provides analytics in FY2025.",
+    "entailment"
+  ],
+  [
+    "Cedar offers analytics in FY2025.",
+    "Willow offers analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar offers analytics in FY2025.",
+    "Cedar offers backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar offers analytics in FY2025.",
+    "Cedar offers analytics in FY2026.",
+    "neutral"
+  ],
+  [
+    "Cedar offers analytics in FY2025.",
+    "Cedar requires analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar offers analytics in FY2025.",
+    "Cedar does not provide analytics in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Cedar does not offer analytics in FY2025.",
+    "Cedar provides analytics in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Cedar does not offer analytics in FY2025.",
+    "Cedar does not provide analytics in FY2025.",
+    "entailment"
+  ],
+  [
+    "Cedar does not offer analytics in FY2025.",
+    "Willow does not offer analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer analytics in FY2025.",
+    "Cedar does not offer backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer analytics in FY2025.",
+    "Cedar does not offer analytics in FY2026.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer analytics in FY2025.",
+    "Cedar does not require analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar offers voice in FY2025.",
+    "Cedar provides voice in FY2025.",
+    "entailment"
+  ],
+  [
+    "Cedar offers voice in FY2025.",
+    "Cedar does not provide voice in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Cedar offers voice in FY2025.",
+    "Willow does not offer voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar offers voice in FY2025.",
+    "Cedar does not offer analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar offers voice in FY2025.",
+    "Cedar does not offer voice in FY2026.",
+    "neutral"
+  ],
+  [
+    "Cedar offers voice in FY2025.",
+    "Cedar does not require voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer voice in FY2025.",
+    "Cedar provides voice in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Cedar does not offer voice in FY2025.",
+    "Willow offers voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer voice in FY2025.",
+    "Cedar offers analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer voice in FY2025.",
+    "Cedar offers voice in FY2026.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer voice in FY2025.",
+    "Cedar requires voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Cedar does not offer voice in FY2025.",
+    "Cedar does not provide voice in FY2025.",
+    "entailment"
+  ],
+  [
+    "Ash offers backup in FY2025.",
+    "Ash provides backup in FY2025.",
+    "entailment"
+  ],
+  [
+    "Ash offers backup in FY2025.",
+    "Cedar offers backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash offers backup in FY2025.",
+    "Ash offers voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash offers backup in FY2025.",
+    "Ash offers backup in FY2026.",
+    "neutral"
+  ],
+  [
+    "Ash offers backup in FY2025.",
+    "Ash requires backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash offers backup in FY2025.",
+    "Ash does not provide backup in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Ash does not offer backup in FY2025.",
+    "Ash provides backup in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Ash does not offer backup in FY2025.",
+    "Ash does not provide backup in FY2025.",
+    "entailment"
+  ],
+  [
+    "Ash does not offer backup in FY2025.",
+    "Cedar does not offer backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash does not offer backup in FY2025.",
+    "Ash does not offer voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash does not offer backup in FY2025.",
+    "Ash does not offer backup in FY2026.",
+    "neutral"
+  ],
+  [
+    "Ash does not offer backup in FY2025.",
+    "Ash does not require backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash offers analytics in FY2025.",
+    "Ash provides analytics in FY2025.",
+    "entailment"
+  ],
+  [
+    "Ash offers analytics in FY2025.",
+    "Ash does not provide analytics in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Ash offers analytics in FY2025.",
+    "Cedar does not offer analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash offers analytics in FY2025.",
+    "Ash does not offer backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash offers analytics in FY2025.",
+    "Ash does not offer analytics in FY2026.",
+    "neutral"
+  ],
+  [
+    "Ash offers analytics in FY2025.",
+    "Ash does not require analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash does not offer analytics in FY2025.",
+    "Ash provides analytics in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Ash does not offer analytics in FY2025.",
+    "Cedar offers analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash does not offer analytics in FY2025.",
+    "Ash offers backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash does not offer analytics in FY2025.",
+    "Ash offers analytics in FY2026.",
+    "neutral"
+  ],
+  [
+    "Ash does not offer analytics in FY2025.",
+    "Ash requires analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash does not offer analytics in FY2025.",
+    "Ash does not provide analytics in FY2025.",
+    "entailment"
+  ],
+  [
+    "Ash offers voice in FY2025.",
+    "Ash provides voice in FY2025.",
+    "entailment"
+  ],
+  [
+    "Ash offers voice in FY2025.",
+    "Cedar offers voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash offers voice in FY2025.",
+    "Ash offers analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash offers voice in FY2025.",
+    "Ash offers voice in FY2026.",
+    "neutral"
+  ],
+  [
+    "Ash offers voice in FY2025.",
+    "Ash requires voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash offers voice in FY2025.",
+    "Ash does not provide voice in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Ash does not offer voice in FY2025.",
+    "Ash provides voice in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Ash does not offer voice in FY2025.",
+    "Ash does not provide voice in FY2025.",
+    "entailment"
+  ],
+  [
+    "Ash does not offer voice in FY2025.",
+    "Cedar does not offer voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash does not offer voice in FY2025.",
+    "Ash does not offer analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Ash does not offer voice in FY2025.",
+    "Ash does not offer voice in FY2026.",
+    "neutral"
+  ],
+  [
+    "Ash does not offer voice in FY2025.",
+    "Ash does not require voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch offers backup in FY2025.",
+    "Larch provides backup in FY2025.",
+    "entailment"
+  ],
+  [
+    "Larch offers backup in FY2025.",
+    "Larch does not provide backup in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Larch offers backup in FY2025.",
+    "Ash does not offer backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch offers backup in FY2025.",
+    "Larch does not offer voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch offers backup in FY2025.",
+    "Larch does not offer backup in FY2026.",
+    "neutral"
+  ],
+  [
+    "Larch offers backup in FY2025.",
+    "Larch does not require backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer backup in FY2025.",
+    "Larch provides backup in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Larch does not offer backup in FY2025.",
+    "Ash offers backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer backup in FY2025.",
+    "Larch offers voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer backup in FY2025.",
+    "Larch offers backup in FY2026.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer backup in FY2025.",
+    "Larch requires backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer backup in FY2025.",
+    "Larch does not provide backup in FY2025.",
+    "entailment"
+  ],
+  [
+    "Larch offers analytics in FY2025.",
+    "Larch provides analytics in FY2025.",
+    "entailment"
+  ],
+  [
+    "Larch offers analytics in FY2025.",
+    "Ash offers analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch offers analytics in FY2025.",
+    "Larch offers backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch offers analytics in FY2025.",
+    "Larch offers analytics in FY2026.",
+    "neutral"
+  ],
+  [
+    "Larch offers analytics in FY2025.",
+    "Larch requires analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch offers analytics in FY2025.",
+    "Larch does not provide analytics in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Larch does not offer analytics in FY2025.",
+    "Larch provides analytics in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Larch does not offer analytics in FY2025.",
+    "Larch does not provide analytics in FY2025.",
+    "entailment"
+  ],
+  [
+    "Larch does not offer analytics in FY2025.",
+    "Ash does not offer analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer analytics in FY2025.",
+    "Larch does not offer backup in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer analytics in FY2025.",
+    "Larch does not offer analytics in FY2026.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer analytics in FY2025.",
+    "Larch does not require analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch offers voice in FY2025.",
+    "Larch provides voice in FY2025.",
+    "entailment"
+  ],
+  [
+    "Larch offers voice in FY2025.",
+    "Larch does not provide voice in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Larch offers voice in FY2025.",
+    "Ash does not offer voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch offers voice in FY2025.",
+    "Larch does not offer analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch offers voice in FY2025.",
+    "Larch does not offer voice in FY2026.",
+    "neutral"
+  ],
+  [
+    "Larch offers voice in FY2025.",
+    "Larch does not require voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer voice in FY2025.",
+    "Larch provides voice in FY2025.",
+    "contradiction"
+  ],
+  [
+    "Larch does not offer voice in FY2025.",
+    "Ash offers voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer voice in FY2025.",
+    "Larch offers analytics in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer voice in FY2025.",
+    "Larch offers voice in FY2026.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer voice in FY2025.",
+    "Larch requires voice in FY2025.",
+    "neutral"
+  ],
+  [
+    "Larch does not offer voice in FY2025.",
+    "Larch does not provide voice in FY2025.",
+    "entailment"
+  ]
+]

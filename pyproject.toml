@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pramaan-ai"
+version = "0.3.0"
+description = "Structured numeric claim verification with source excerpts"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+pramaan = "pramaan.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.optional-dependencies]
+api = ["fastapi==0.141.1","uvicorn==0.52.1","httpx==0.28.1"]
+
+train = ["numpy==2.3.5"]
+
+[tool.setuptools.package-data]
+pramaan = ["alignment.json"]

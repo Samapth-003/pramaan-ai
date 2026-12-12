@@ -1,0 +1,82 @@
+{
+  "extraction": {
+    "gold": 9,
+    "precision": 1.0,
+    "recall": 0.7777777777777778,
+    "f1": 0.875
+  },
+  "verification": {
+    "n": 18,
+    "macro_f1": 1.0,
+    "refutation_f1": 1.0,
+    "numeric_n": 11,
+    "numeric_accuracy": 1,
+    "trace_n": 17,
+    "traceability": 1,
+    "abstention": 0.38888888888888884,
+    "decisive_accuracy": 1,
+    "errors": [],
+    "median_ms_profiled": 0.6345000000000001,
+    "peak_python_bytes": 79998
+  },
+  "nli": {
+    "count": 144,
+    "accuracy": 1,
+    "multiclass_brier": 1.9333333332038902e-13,
+    "ece": 1.6666666665295557e-07,
+    "temperature": 1
+  },
+  "nli_dev_temperature": {
+    "count": 144,
+    "accuracy": 1,
+    "multiclass_brier": 1.4221213855184115e-17,
+    "ece": 1.3706055734807876e-09,
+    "temperature": 0.75
+  },
+  "retrieval": {
+    "full": {
+      "recall_5": 1,
+      "top1": 1
+    },
+    "keyword_only": {
+      "recall_5": 0.5,
+      "top1": 0.1
+    },
+    "vector_only": {
+      "recall_5": 0.5,
+      "top1": 0.1
+    },
+    "keyword": {
+      "recall_5": 1,
+      "top1": 1
+    },
+    "vector": {
+      "recall_5": 1,
+      "top1": 1
+    },
+    "authority": {
+      "recall_5": 1,
+      "top1": 1
+    },
+    "time": {
+      "recall_5": 1,
+      "top1": 1
+    },
+    "independence": {
+      "recall_5": 1,
+      "top1": 1
+    },
+    "direct": {
+      "recall_5": 1,
+      "top1": 1
+    },
+    "contradiction": {
+      "recall_5": 1,
+      "top1": 1
+    },
+    "scope": {
+      "recall_5": 0.5,
+      "top1": 0.1
+    }
+  }
+}

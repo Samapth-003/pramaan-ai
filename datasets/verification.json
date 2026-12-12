@@ -1,0 +1,20 @@
+[
+ ["In FY2025, Iris reported revenue of INR 3 crore.", "Iris reported revenue of INR 30 million in FY2025.", "SUPPORTED"],
+ ["Iris's revenue was at least INR 4 crore in FY2025.", "Iris reported revenue of INR 30 million in FY2025.", "REFUTED"],
+ ["Iris's revenue was INR 3 crore in FY2024.", "Iris reported revenue of INR 30 million in FY2025.", "INSUFFICIENT_EVIDENCE"],
+ ["Iris reported profit of USD 10 million in FY2025.", "Iris reported profit of INR 10 million in FY2025.", "INSUFFICIENT_EVIDENCE"],
+ ["Iris reported uptime of 99.5% in FY2024.", "Iris reported uptime of 99.5% in FY2024. Iris reported uptime of 99.6% in FY2024.", "CONFLICTING_EVIDENCE"],
+ ["Iris will offer delivery in FY2026.", "Iris offers delivery in FY2026.", "NOT_VERIFIABLE"],
+ ["Iris offers delivery in FY2026.", "Iris provides delivery in FY2026.", "SUPPORTED"],
+ ["Iris offers delivery in FY2026.", "Iris does not provide delivery in FY2026.", "REFUTED"],
+ ["Iris offers delivery in FY2026.", "Iris provides delivery in FY2026. Iris never offers delivery in FY2026.", "CONFLICTING_EVIDENCE"],
+ ["Iris accepts cards in FY2026.", "Iris accepts cards in FY2026.", "OUTDATED"],
+ ["Iris accepts cards in FY2025.", "Iris accepts cards in FY2025.", "PARTIALLY_SUPPORTED"],
+ ["Iris reported distance of 1 km in 2024.", "Iris reported distance of 1000 m in 2024.", "SUPPORTED"],
+ ["Iris reported delay of at most 2 hours in 2025.", "Iris reported delay of 121 minutes in 2025.", "REFUTED"],
+ ["Iris reported mass of 1200 g in 2025.", "Iris reported mass of 1.2 kg in 2025.", "SUPPORTED"],
+ ["Iris reported growth of 4% in 2025.", "Iris reported growth of 400 bps in 2025.", "SUPPORTED"],
+ ["Iris's sales were USD 90 in 2025.", "Iris reported sales of USD 90 in 2025.", "SUPPORTED"],
+ ["Iris's profit was less than INR 0 in 2025.", "Iris reported profit of INR -0.01 in 2025.", "SUPPORTED"],
+ ["Iris does not support payroll in 2025.", "Iris supports payroll in 2025.", "REFUTED"]
+]

@@ -1,0 +1,8 @@
+{
+  "as_of": "2026-04-06T09:00:00+05:30",
+  "text": "In FY2025, Nova reported revenue of INR 12 crore. Nova offers backup in FY2025. Nova will double revenue in FY2026. Nova's uptime was at least 99.9% in FY2025.",
+  "sources": [
+    {"id":"notice","publisher":"Nova","url":"https://nova.example/notice","primary":true,"published_at":"2026-04-01T08:00:00Z","format":"prose","text":"Nova reported revenue of INR 120 million in FY2025. Nova provides backup in FY2025. Nova's uptime was 99.7% in FY2025."},
+    {"id":"review","publisher":"Lab","url":"https://lab.example/nova","published_at":"2026-04-02T08:00:00Z","format":"prose","text":"Nova does not offer backup in FY2025."}
+  ]
+}

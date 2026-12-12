@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "PRAMAAN v2",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pramaan",
+      "args": [
+        "assess",
+        "examples/assessment.json"
+      ],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      },
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "PRAMAAN sample",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pramaan",
+      "args": [
+        "examples/claims.json",
+        "examples/sources.json"
+      ],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      },
+      "console": "integratedTerminal"
+    }
+  ]
+}
