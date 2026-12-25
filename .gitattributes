@@ -1,2 +1,3 @@
-* text=auto
+# Same bytes on every system, so SHA256SUMS also verifies on Windows.
+* text=auto eol=lf
 *.cmd text eol=crlf
