@@ -1,5 +1,9 @@
 # Change log
 
+## Unreleased
+
+Installation steps no longer point at a wheel that is absent from the GitHub repository. Line endings are fixed per file type, and SHA256SUMS lists only files in the repository.
+
 ## 0.3.0
 
 Checks controlled English and structured claims against local evidence. It preserves citations and conflicts, compares exact quantities, filters by time and can abstain.
